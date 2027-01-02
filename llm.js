@@ -2,7 +2,7 @@ import Anthropic from '@anthropic-ai/sdk';
 
 const client = new Anthropic();
 
-const MODEL = 'deepseek-v4.1-flash-1017';
+const MODEL = 'deepseek-v4.1-flash-1214';
 const MAX_TOKENS = 16000;
 
 export async function callLLM(messages, tools) {

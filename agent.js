@@ -6,8 +6,6 @@ export async function runAgent(query) {
   let isFinish = false;
   while (!isFinish) {
     const response = await callLLM(messages, toolDefs);
-    console.log("response-->");
-    console.log(JSON.stringify(response, null, 2));
     messages.push({ role: 'assistant', content: response.content });
     switch (response.stop_reason) {
       case "end_turn": isFinish = true; break;
